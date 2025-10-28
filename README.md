@@ -2,7 +2,7 @@
 
 Requirements:
 - Version all your work in git.
-- Create a folder at the root of the project with your class 'eerial number** - it should be a double digit.  This is how the project root should look like:
+- Create a folder at the root of the project with your class 'serial number** - it should be a double digit.  This is how the project root should look like:
 
 ```                                                  
 ./
