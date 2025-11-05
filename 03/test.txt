@@ -1,0 +1,9 @@
+gene:BRCA1 organism:Homo sapiens
+gene:TP53 organism:Homo sapiens
+gene:MT-CO1 organism:Homo sapiens
+gene:CD4 organism:Homo sapiens
+gene:CD8A organism:Homo sapiens
+gene:CXCL8 organism:Homo sapiens
+gene:MAPK1 organism:Homo sapiens
+gene:BRAF organism:Homo sapiens
+gene:JAK2 organism:Homo sapiens
